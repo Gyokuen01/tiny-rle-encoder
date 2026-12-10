@@ -1,2 +1,1 @@
-let f=require('fs'),i='/input/',d=f.readdirSync(i)[0]
-f.writeFileSync('/output/'+d.slice(0,-2)+'out',(f.readFileSync(i+d)+'').replace(/^.*\n|(.)\1*/g,(m,c)=>c?m.length+c:''))
+import f from"fs";let[g]=f.readdirSync("/input");f.writeFileSync("/output/"+g.slice(0,-2)+"out",(f.readFileSync("/input/"+g)+"").replace(/^.*\n|(.)\1*/g,(m,c)=>c?m.length+c:""))
